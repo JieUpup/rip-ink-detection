@@ -1,0 +1,34 @@
+# All hyperparameters in one place. Override via CLI args in train.py.
+
+data:
+  segment_id: 20230827161847
+  z_start: 26
+  z_depth: 16
+  crop_y: [200, 5600]
+  crop_x: [1000, 4600]
+  # Validation rectangle in CROPPED coordinates [y0, y1, x0, x1]
+  validation_rect: [2750, 3774, 1350, 2374]
+
+dataset:
+  tile_size: 256
+  stride: 128
+  min_ink_fraction: 0.05      # training tiles must exceed this
+
+train:
+  batch_size: 4
+  num_workers: 2
+  num_epochs: 40
+  lr: 1.0e-4
+  weight_decay: 0.01
+  grad_clip: 10.0
+  log_every: 1                # epochs between validation IoU checks
+  seed: 42
+
+model:
+  n_channels: 64              # output channels of the Z-aggregation block
+
+rip:
+  k_range: [1, 2, 3, 4, 5, 6, 7, 8]
+  n_samples_linear: 10000
+  n_samples_nonlinear: 2000
+  k_for_main_result: 3

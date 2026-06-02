@@ -1,0 +1,13 @@
+venv-rip/
+venv/
+__pycache__/
+*.pyc
+*.tar
+*.tar.gz
+.DS_Store
+# 大文件 / 数据 / 权重，不要进 git
+*.ckpt
+*.pth
+*.zarr
+data/
+datasets/

@@ -1,0 +1,53 @@
+nohup: ignoring input
+Device: cuda
+Loading segment ...
+  Fetching volume [z=26:42, y=200:5600, x=1000:4600] ...
+  Volume OK: (16, 5400, 3600)
+  Loading ink labels from local PNG ...
+  Label OK: (5400, 3600)  nonzero fraction: 0.1865
+Volume: (16, 5400, 3600)  Label: (5400, 3600)
+Train tiles: 564  Valid tiles: 36
+Variant: mean   Params: 31.08M
+  epoch   1  loss=1.0509  val_IoU=0.1219  [4.7s]
+  epoch   2  loss=0.6091  val_IoU=0.2982  [4.1s]
+  epoch   3  loss=0.5447  val_IoU=0.0537  [4.1s]
+  epoch   4  loss=0.4841  val_IoU=0.3792  [4.1s]
+  epoch   5  loss=0.3934  val_IoU=0.0117  [4.1s]
+  epoch   6  loss=0.2840  val_IoU=0.2687  [4.1s]
+  epoch   7  loss=0.2177  val_IoU=0.4074  [4.0s]
+  epoch   8  loss=0.1307  val_IoU=0.0237  [4.0s]
+  epoch   9  loss=0.0995  val_IoU=0.2791  [4.1s]
+  epoch  10  loss=0.0676  val_IoU=0.1604  [4.1s]
+  epoch  11  loss=0.0555  val_IoU=0.2116  [4.1s]
+  epoch  12  loss=0.0400  val_IoU=0.1256  [4.2s]
+  epoch  13  loss=0.0315  val_IoU=0.1303  [4.2s]
+  epoch  14  loss=0.0278  val_IoU=0.0521  [4.2s]
+  epoch  15  loss=0.0233  val_IoU=0.1364  [4.3s]
+  epoch  16  loss=0.0198  val_IoU=0.0936  [4.1s]
+  epoch  17  loss=0.0170  val_IoU=0.2385  [4.1s]
+  epoch  18  loss=0.0160  val_IoU=0.1577  [4.1s]
+  epoch  19  loss=0.0148  val_IoU=0.1558  [4.1s]
+  epoch  20  loss=0.0165  val_IoU=0.2138  [4.1s]
+  epoch  21  loss=0.0146  val_IoU=0.1615  [4.1s]
+  epoch  22  loss=0.0136  val_IoU=0.1781  [4.1s]
+  epoch  23  loss=0.0119  val_IoU=0.1788  [4.1s]
+  epoch  24  loss=0.0109  val_IoU=0.1089  [4.1s]
+  epoch  25  loss=0.0104  val_IoU=0.1542  [4.1s]
+  epoch  26  loss=0.0107  val_IoU=0.1140  [4.2s]
+  epoch  27  loss=0.0099  val_IoU=0.1749  [4.1s]
+  epoch  28  loss=0.0096  val_IoU=0.1253  [4.1s]
+  epoch  29  loss=0.0092  val_IoU=0.1024  [4.2s]
+  epoch  30  loss=0.0088  val_IoU=0.1358  [4.1s]
+  epoch  31  loss=0.0085  val_IoU=0.1073  [4.1s]
+  epoch  32  loss=0.0086  val_IoU=0.1013  [4.2s]
+  epoch  33  loss=0.0083  val_IoU=0.1283  [4.1s]
+  epoch  34  loss=0.0089  val_IoU=0.1236  [4.1s]
+  epoch  35  loss=0.0083  val_IoU=0.1649  [4.2s]
+  epoch  36  loss=0.0084  val_IoU=0.1023  [4.1s]
+  epoch  37  loss=0.0081  val_IoU=0.1145  [4.1s]
+  epoch  38  loss=0.0080  val_IoU=0.1154  [4.1s]
+  epoch  39  loss=0.0079  val_IoU=0.1200  [4.2s]
+  epoch  40  loss=0.0080  val_IoU=0.1168  [4.2s]
+
+Done. Best val IoU: 0.4074
+Artifacts in results/run1/mean
